@@ -1,16 +1,16 @@
-## Hi there 👋
+# Alain Garcia
 
-<!--
-**alainsailfrom/alainsailfrom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cruise travel advisor and builder behind the Sail From cruise sites.
 
-Here are some ideas to get you started:
+## Sail From cruise sites
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Sail From Florida](https://sailfromflorida.com)
+- [Sail From Miami](https://sailfrommiami.com)
+- [Sail From Orlando](https://sailfromorlando.com)
+- [Sail From Tampa](https://sailfromtampa.com)
+- [Sail From Texas](https://sailfromtexas.com)
+- [Sail From Seattle](https://sailfromseattle.com)
+
+## How I build
+
+I use Grok Bot for multi-site publishing across the Sail From cruise sites and for YouTube automation workflows.
